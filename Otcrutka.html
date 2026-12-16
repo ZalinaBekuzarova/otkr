@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Днём мультфильмов!</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+      background-color: #dceeff;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bg-emojis {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .bg-emojis span {
+      position: fixed;
+      font-size: 38px;
+      opacity: 0.72;
+      animation: floatEmoji 3.6s ease-in-out infinite;
+    }
+
+    .bg-emojis span:nth-child(1) {
+      content: "😎";
+      top: 10%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .bg-emojis span:nth-child(2) {
+      top: 14%;
+      right: 12%;
+      animation-delay: 0.6s;
+    }
+
+    .bg-emojis span:nth-child(3) {
+      top: 48%;
+      left: 7%;
+      animation-delay: 1.2s;
+    }
+
+    .bg-emojis span:nth-child(4) {
+      top: 52%;
+      right: 8%;
+      animation-delay: 1.8s;
+    }
+
+    .bg-emojis span:nth-child(5) {
+      bottom: 12%;
+      left: 14%;
+      animation-delay: 2.4s;
+    }
+
+    .bg-emojis span:nth-child(6) {
+      bottom: 12%;
+      right: 14%;
+      animation-delay: 3s;
+    }
+
+    @keyframes floatEmoji {
+      0%, 100% {
+        transform: translateY(0) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-10px) rotate(8deg);
+      }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    @keyframes textAppear {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 44px;
+      color: #9406bf;
+      margin: 0 0 12px;
+      opacity: 0;
+      animation: textAppear 0.7s ease-out 0.15s forwards;
+    }
+
+    p {
+      font-size: 34px;
+      color: #871c93;
+      margin: 0 0 12px;
+      opacity: 0;
+      animation: textAppear 0.9s ease-out 0.6s forwards;
+    }
+
+    .art-img {
+      width: 340px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-emojis" aria-hidden="true">
+    <span>😎</span>
+    <span>👀</span>
+    <span>🎬</span>
+    <span>😎</span>
+    <span>👀</span>
+    <span>🎬</span>
+  </div>
+
+  <div class="card">
+    <h1>С Днём мультфильмов!</h1>
+    <p>Пора смотреть что-то новое!</p>
+    <img class="art-img" src="Stitch_Has_a_Glitch_-_Lilo_instigates_a_fight_with_Stitch.webp" alt="Лило и Стич">
+  </div>
+
+</body>
+</html>
